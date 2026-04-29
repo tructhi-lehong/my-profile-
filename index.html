@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Thi Le Hong Truc — Profile</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <div class="sidebar-logo">T.</div>
+    <ul class="sidebar-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#sports">Sports</a></li>
+      <li><a href="#travel">Travel</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#project">Project</a></li>
+      <li><a href="#website">Website</a></li>
+      <li><a href="#footer">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- MAIN CONTENT -->
+  <main class="main">
+
+    <!-- HERO / ABOUT -->
+    <section id="about" class="hero">
+      <div class="hero-text">
+        <p class="hero-label">Hello, I'm</p>
+        <h1 class="hero-name">Thi<br>Le Hong Truc</h1>
+        <p class="hero-sub">Bachelor in Management · ICN Business School · Paris</p>
+        <p class="hero-bio">
+          I'm a 21-year-old Vietnamese student currently living and studying in Paris, in my second year of a Bachelor in Management at ICN Business School. I'm passionate about finance and accounting, and actively looking for an internship or alternance in these fields.
+        </p>
+        <div class="hero-tags">
+          <span class="tag">Finance</span>
+          <span class="tag">Accounting</span>
+          <span class="tag">Paris</span>
+          <span class="tag">Open to Internship</span>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="photo-frame">
+          <img src="images\profile-pic.jpg" alt="Thi Le Hong Truc" onerror="this.style.display='none'; this.parentElement.classList.add('no-img')"/>
+          <div class="photo-placeholder"><i class="fa-solid fa-user"></i></div>
+        </div>
+        <div class="photo-deco"></div>
+      </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="section-divider"></div>
+
+    <!-- SECTION: SPORTS -->
+    <section id="sports" class="interest-section">
+      <div class="section-number">01</div>
+      <div class="section-content">
+        <h2 class="section-title">Sports <span class="emoji">🏸</span></h2>
+        <p class="section-text">
+          I've always been active — badminton, martial arts, skating, billiards, skiing, and tennis are all part of my world. Every weekend you'll find me on the badminton court, at the billiard table, or rolling around on my patins. Sport keeps me grounded and energized, and I love how each discipline teaches discipline in its own way.
+        </p>
+        <div class="sport-pills">
+          <span>🏸 Badminton</span>
+          <span>🥋 Martial Arts</span>
+          <span>⛷️ Skiing</span>
+          <span>🎱 Billiards</span>
+          <span>🛼 Skating</span>
+          <span>🎾 Tennis</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: TRAVEL -->
+    <section id="travel" class="interest-section alt">
+      <div class="section-number">02</div>
+      <div class="section-content">
+        <h2 class="section-title">Travel <span class="emoji">✈️</span></h2>
+        <p class="section-text">
+          Living in Paris has already taken me to the Netherlands, Belgium, and across France — and I'm just getting started. My travel bucket list is growing fast: Japan, China, and Italy are next on my radar. I love discovering new cultures, cuisines, and cities that push me out of my comfort zone.
+        </p>
+        <div class="travel-visited">
+          <div class="travel-col">
+            <p class="travel-col-title">Been to 🗺️</p>
+            <p>🇻🇳 Vietnam &nbsp; 🇫🇷 France &nbsp; 🇳🇱 Netherlands &nbsp; 🇧🇪 Belgium</p>
+          </div>
+          <div class="travel-col">
+            <p class="travel-col-title">Dream destinations ✨</p>
+            <p>🇯🇵 Japan &nbsp; 🇨🇳 China &nbsp; 🇮🇹 Italy</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: HOBBIES -->
+    <section id="hobbies" class="interest-section">
+      <div class="section-number">03</div>
+      <div class="section-content">
+        <h2 class="section-title">Hobbies <span class="emoji">🎮</span></h2>
+        <p class="section-text">
+          When I'm not studying or playing sports, you'll find me watching series, playing video games, or deep-diving into finance content on YouTube. I also love listening to music while working — it helps me stay focused and in the zone. Basically, I'm someone who's always doing something.
+        </p>
+        <div class="sport-pills">
+          <span>🎬 Series</span>
+          <span>🎮 Video Games</span>
+          <span>📈 Finance YouTube</span>
+          <span>🎵 Music</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- DIVIDER -->
+    <div class="section-divider"></div>
+
+    <!-- PROJECT -->
+    <section id="project" class="project-section">
+      <h2 class="project-heading">Featured Project</h2>
+      <div class="project-card">
+        <div class="project-badge">Group Project · ICN Business School</div>
+        <h3 class="project-name">🍪 The Cookie Lab</h3>
+        <p class="project-desc">
+          A startup concept developed as part of a school group project. The Cookie Lab is a premium cookie brand that combines fun, interactivity, and quality — featuring a unique <strong>Build-Your-Own Cookie</strong> customization experience. The concept includes Signature Cookies and Therapeutic Cookies, targeting young adults and dessert lovers with a warm, playful brand identity. The project covered brand strategy, visual identity, target audience analysis, competitor research, and UX design for a one-page website.
+        </p>
+        <div class="project-tags">
+          <span>Branding</span>
+          <span>UX Strategy</span>
+          <span>Web Design</span>
+          <span>F&amp;B Startup</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- WEBSITE RECOMMENDATION -->
+    <section id="website" class="website-section">
+      <h2 class="website-heading">A Website I Recommend</h2>
+      <div class="website-card">
+        <div class="website-icon">📚</div>
+        <div class="website-info">
+          <h3>STUDY4</h3>
+          <p>
+            An excellent online platform for language exam preparation — covering IELTS, TOEIC, HSK, and more. It offers real practice tests sourced from Cambridge and other trusted providers, with automatic grading, detailed answer explanations, and a community comment section under each test. I used it daily while preparing for my IELTS exam and it made a real difference.
+          </p>
+          <a href="https://study4.com" target="_blank" class="website-link">Visit STUDY4 →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER / CONTACT -->
+    <footer id="footer" class="footer">
+      <p class="footer-title">Let's connect</p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/tructhi.1202" target="_blank" title="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/zhushi.12" target="_blank" title="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/hong-truc-thi-le-0b32b7333" target="_blank" title="LinkedIn">
+          <i class="fa-brands fa-linkedin-in"></i>
+        </a>
+      </div>
+      <p class="footer-copy">© 2025 Thi Le Hong Truc — Made with ♥ in Paris</p>
+    </footer>
+
+  </main>
+
+</body>
+</html>

@@ -1,0 +1,484 @@
+/* ===================== RESET & BASE ===================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --navy:       #0f2d5e;
+  --navy-dark:  #091d3f;
+  --navy-mid:   #1a3d70;
+  --cream:      #fdf6ec;
+  --pastel-blue:#d6e8ff;
+  --pastel-mint:#d4f0e8;
+  --pastel-lav: #e8dff5;
+  --pastel-peach:#fde8d8;
+  --gold:       #e8c97a;
+  --text-dark:  #1a1a2e;
+  --text-mid:   #3a3a5c;
+  --text-light: #7a7a9a;
+  --sidebar-w:  220px;
+  --radius:     18px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--cream);
+  color: var(--text-dark);
+  display: flex;
+  min-height: 100vh;
+}
+
+/* ===================== SIDEBAR ===================== */
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: var(--sidebar-w);
+  height: 100vh;
+  background: var(--navy-dark);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+  z-index: 100;
+}
+
+.sidebar-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: var(--gold);
+  margin-bottom: 50px;
+  letter-spacing: -1px;
+}
+
+.sidebar-links {
+  list-style: none;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.sidebar-links li a {
+  display: block;
+  padding: 10px 18px;
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+}
+
+.sidebar-links li a:hover {
+  background: rgba(255,255,255,0.1);
+  color: var(--gold);
+  padding-left: 24px;
+}
+
+/* ===================== MAIN ===================== */
+.main {
+  margin-left: var(--sidebar-w);
+  flex: 1;
+  padding: 0 60px 0 70px;
+  max-width: calc(100vw - var(--sidebar-w));
+}
+
+/* ===================== HERO ===================== */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  padding: 80px 0 70px;
+  min-height: 90vh;
+}
+
+.hero-text {
+  flex: 1;
+  max-width: 560px;
+}
+
+.hero-label {
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  color: var(--text-light);
+  font-weight: 500;
+  margin-bottom: 12px;
+}
+
+.hero-name {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(3rem, 6vw, 5.5rem);
+  font-weight: 900;
+  color: var(--navy-dark);
+  line-height: 1.05;
+  margin-bottom: 16px;
+}
+
+.hero-sub {
+  font-size: 0.95rem;
+  color: var(--navy-mid);
+  font-weight: 500;
+  margin-bottom: 22px;
+  letter-spacing: 0.02em;
+}
+
+.hero-bio {
+  font-size: 1rem;
+  line-height: 1.75;
+  color: var(--text-mid);
+  margin-bottom: 28px;
+  max-width: 480px;
+}
+
+.hero-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.tag {
+  background: var(--navy);
+  color: #fff;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+
+/* PHOTO */
+.hero-photo {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.photo-frame {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 5px solid var(--navy);
+  background: var(--pastel-blue);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+}
+
+.photo-frame img {
+  width: 110%;
+  height: 110%;
+  object-fit: cover;
+  object-position: 55% 35%;
+}
+
+.photo-placeholder {
+  font-size: 5rem;
+  color: var(--navy);
+  opacity: 0.3;
+}
+
+.photo-frame.no-img .photo-placeholder {
+  display: flex;
+}
+
+.photo-deco {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: var(--gold);
+  top: 18px;
+  left: 18px;
+  z-index: 1;
+}
+
+/* ===================== DIVIDER ===================== */
+.section-divider {
+  height: 2px;
+  background: linear-gradient(to right, var(--navy), transparent);
+  margin: 10px 0;
+  border-radius: 2px;
+}
+
+/* ===================== INTEREST SECTIONS ===================== */
+.interest-section {
+  display: flex;
+  gap: 30px;
+  padding: 60px 0;
+  border-bottom: 1px solid rgba(15,45,94,0.08);
+}
+
+.interest-section.alt {
+  background: transparent;
+}
+
+.section-number {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  font-weight: 900;
+  color: rgba(15,45,94,0.07);
+  line-height: 1;
+  flex-shrink: 0;
+  width: 80px;
+  padding-top: 4px;
+}
+
+.section-content {
+  flex: 1;
+}
+
+.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--navy-dark);
+  margin-bottom: 16px;
+}
+
+.section-text {
+  font-size: 0.97rem;
+  line-height: 1.8;
+  color: var(--text-mid);
+  max-width: 620px;
+  margin-bottom: 22px;
+}
+
+.sport-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.sport-pills span {
+  background: var(--pastel-blue);
+  color: var(--navy-dark);
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: 1px solid rgba(15,45,94,0.12);
+}
+
+.travel-visited {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.travel-col-title {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 6px;
+  font-size: 0.88rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.travel-col p:last-child {
+  font-size: 0.95rem;
+  color: var(--text-mid);
+  line-height: 1.7;
+}
+
+/* ===================== PROJECT ===================== */
+.project-section {
+  padding: 70px 0;
+}
+
+.project-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--navy-dark);
+  margin-bottom: 28px;
+}
+
+.project-card {
+  background: var(--navy-dark);
+  color: #fff;
+  border-radius: var(--radius);
+  padding: 40px 44px;
+  max-width: 680px;
+  position: relative;
+  overflow: hidden;
+}
+
+.project-card::before {
+  content: '';
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 200px;
+  height: 200px;
+  background: var(--gold);
+  opacity: 0.08;
+  border-radius: 50%;
+}
+
+.project-badge {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy-dark);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.project-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.9rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #fff;
+}
+
+.project-desc {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: rgba(255,255,255,0.78);
+  margin-bottom: 22px;
+}
+
+.project-desc strong {
+  color: var(--gold);
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.project-tags span {
+  border: 1px solid rgba(255,255,255,0.25);
+  color: rgba(255,255,255,0.75);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+}
+
+/* ===================== WEBSITE ===================== */
+.website-section {
+  padding: 70px 0;
+  border-top: 1px solid rgba(15,45,94,0.08);
+}
+
+.website-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  color: var(--navy-dark);
+  margin-bottom: 28px;
+}
+
+.website-card {
+  display: flex;
+  gap: 28px;
+  align-items: flex-start;
+  background: var(--pastel-lav);
+  border-radius: var(--radius);
+  padding: 36px 40px;
+  max-width: 680px;
+  border: 1px solid rgba(15,45,94,0.08);
+}
+
+.website-icon {
+  font-size: 2.8rem;
+  flex-shrink: 0;
+}
+
+.website-info h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: var(--navy-dark);
+  margin-bottom: 10px;
+}
+
+.website-info p {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text-mid);
+  margin-bottom: 16px;
+}
+
+.website-link {
+  display: inline-block;
+  background: var(--navy);
+  color: #fff;
+  text-decoration: none;
+  padding: 9px 22px;
+  border-radius: 999px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.website-link:hover {
+  background: var(--navy-mid);
+}
+
+/* ===================== FOOTER ===================== */
+.footer {
+  background: var(--navy-dark);
+  color: #fff;
+  text-align: center;
+  padding: 60px 40px;
+  border-radius: var(--radius) var(--radius) 0 0;
+  margin-top: 40px;
+}
+
+.footer-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--gold);
+  margin-bottom: 28px;
+}
+
+.footer-socials {
+  display: flex;
+  justify-content: center;
+  gap: 18px;
+  margin-bottom: 28px;
+}
+
+.footer-socials a {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.25);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+  text-decoration: none;
+  transition: all 0.25s;
+}
+
+.footer-socials a:hover {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy-dark);
+}
+
+.footer-copy {
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.4);
+}
